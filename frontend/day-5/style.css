@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #fff;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    background-color: #111;
+}
+
+#bg{
+    height: 100%;
+    width: 100%;
+    background-image: url(https://images.unsplash.com/photo-1743093032165-085be78f7278?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw0Mnx8fGVufDB8fHx8fA%3D%3D);
+    background-repeat: no-repeat;              /*     isse image repeat nhi hogi   */
+    background-size: cover;     /*      yeh image ko width wise cover krta hain mtlb ki width wise image aache se arrange ho jayegi  */
+      /* background-size: contain;   */   /*         yeh image ko height wise cover krta hain mtlb ki height wise image aache se arrange ho jayegi  */
+     background-position: 0% 30%;   /*     isse image aage piche kar sakte hain pehle value x axis me travel krne ke ,liye hoti hain aur dusri y axis me travel krne ke liye hoti hain  */
+}
