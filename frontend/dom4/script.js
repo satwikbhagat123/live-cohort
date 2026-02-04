@@ -108,6 +108,25 @@
 
 // //wheel Event Example
 // var box = document.querySelector('#box') 
-// box.addEventListener('wheel',function(dets){
+// document.addEventListener('wheel',function(dets){
 //     console.log(dets);// box pe wheel scroll krne pe event perfom hoga aur dets me wheel ki puri information milegi
+// })
+
+// Key Down Event Example
+// var box = document.querySelector('#box') 
+// document.addEventListener('keydown',function(dets){
+//     console.log(dets);// document pe koi bhi key press krne pe event perfom hoga aur dets me key ki puri information milegi
+// })
+
+
+// Key Up Event Example
+// var box = document.querySelector('#box') 
+// document.addEventListener('keyup',function(dets){
+//     console.log(dets);// document pe koi bhi key press krne pe event perfom hoga aur dets me key ki puri information milegi
+// })
+
+
+// var box = document.querySelector('#box') 
+// document.addEventListener('scroll',function(dets){
+//     console.log(dets);// document pe scroll krne pe event perfom hoga aur dets me scroll ki puri information milegi
 // })
